@@ -1,91 +1,105 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
+<!DOCTYPE html><html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bolos da Khadija</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      background: #fff3e6;
-    }
-    header {
-      background: #d2691e;
-      color: white;
-      padding: 20px;
-      text-align: center;
-    }
-    section {
-      padding: 20px;
-      max-width: 900px;
-      margin: auto;
-      background: white;
-      margin-top: 20px;
-      border-radius: 10px;
-    }
-    .bolos {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 15px;
-    }
-    .bolo {
-      border: 1px solid #eee;
-      padding: 15px;
-      border-radius: 10px;
-      text-align: center;
-    }
-    a.botao {
-      display: inline-block;
-      margin-top: 10px;
-      background: #25d366;
-      color: white;
-      padding: 10px 15px;
-      text-decoration: none;
-      border-radius: 5px;
-    }
-    footer {
-      background: #333;
-      color: white;
-      text-align: center;
-      padding: 10px;
-      margin-top: 20px;
-    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; background:#faf7f5; color:#333; }
+    header { padding: 24px; background: linear-gradient(90deg, #fbd5d5, #fde68a); text-align:center; }
+    header h1 { margin:0; font-size: 32px; }
+    header p { margin-top: 6px; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
+    .card { background:#fff; border-radius: 18px; padding: 14px; box-shadow: 0 10px 20px rgba(0,0,0,.06); transition: transform .25s ease, box-shadow .25s ease; }
+    .card:hover { transform: translateY(-4px); box-shadow: 0 18px 28px rgba(0,0,0,.08); }
+    .card img { width:100%; border-radius: 14px; height: 180px; object-fit: cover; }
+    .card h3 { margin: 10px 0 6px; font-size: 18px; }
+    .price { font-weight: bold; margin: 4px 0 10px; }
+    .btn { display:inline-block; padding: 8px 12px; border-radius: 999px; background:#ef4444; color:#fff; text-decoration:none; font-size: 14px; }
+    .section-title { margin: 30px 0 14px; font-size: 22px; text-align:center; }
+    footer { margin-top: 40px; text-align:center; padding: 20px; color:#555; }
   </style>
 </head>
 <body>
-
-<header>
-  <h1>Bolos da Khadija</h1>
-  <p>Bolos caseiros feitos com amor 🍰</p>
-</header>
-
-<section>
-  <h2>Nossos Bolos</h2>
-  <div class="bolos">
-    <div class="bolo">
-      <h3>Bolo de Chocolate</h3>
-      <p>Fofinho e delicioso</p>
-      <p><strong>R$ 35,00</strong></p>
-      <a class="botao" href="https://wa.me/55SEUNUMERO">Pedir no WhatsApp</a>
-    </div>
-    <div class="bolo">
-      <h3>Bolo de Cenoura</h3>
-      <p>Com cobertura de chocolate</p>
-      <p><strong>R$ 30,00</strong></p>
-      <a class="botao" href="https://wa.me/55SEUNUMERO">Pedir no WhatsApp</a>
-    </div>
+  <header>
+    <h1>Bolos da Khadija</h1>
+    <p>Bolos caseiros feitos com amor ❤️</p>
+  </header>  <div class="container">
+    <h2 class="section-title">Nossos Bolos</h2><div class="grid">
+  <div class="card">
+    <img src="https://placehold.co/600x400?text=Bolo+de+Chocolate" alt="Bolo de Chocolate" />
+    <h3>Bolo de Chocolate</h3>
+    <p class="price">R$ 35,00</p>
+    <p>Fofinho, molhadinho e com cobertura deliciosa.</p>
   </div>
-</section>
 
-<section>
-  <h2>Contato</h2>
-  <p>📞 Pedidos pelo WhatsApp</p>
-</section>
+  <div class="card">
+    <img src="https://placehold.co/600x400?text=Bolo+de+Cenoura" alt="Bolo de Cenoura" />
+    <h3>Bolo de Cenoura</h3>
+    <p class="price">R$ 30,00</p>
+    <p>Clássico com cobertura de chocolate.</p>
+  </div>
 
-<footer>
-  <p>© 2026 - Bolos da Khadija</p>
-</footer>
+  <div class="card">
+    <img src="https://placehold.co/600x400?text=Bolo+de+Laranja" alt="Bolo de Laranja" />
+    <h3>Bolo de Laranja</h3>
+    <p class="price">R$ 28,00</p>
+    <p>Sabor cítrico leve e muito macio.</p>
+  </div>
 
+  <div class="card">
+    <img src="https://placehold.co/600x400?text=Bolo+de+Coco" alt="Bolo de Coco" />
+    <h3>Bolo de Coco</h3>
+    <p class="price">R$ 32,00</p>
+    <p>Com leite condensado e coco ralado.</p>
+  </div>
+
+  <div class="card">
+    <img src="https://placehold.co/600x400?text=Bolo+de+Morango" alt="Bolo de Morango" />
+    <h3>Bolo de Morango</h3>
+    <p class="price">R$ 40,00</p>
+    <p>Recheado com creme e morangos frescos.</p>
+  </div>
+
+  <div class="card">
+    <img src="https://placehold.co/600x400?text=Bolo+de+Leite+Ninho" alt="Bolo de Leite Ninho" />
+    <h3>Bolo de Leite Ninho</h3>
+    <p class="price">R$ 45,00</p>
+    <p>Recheio cremoso e super delicado.</p>
+  </div>
+</div>
+
+<h2 class="section-title">Contato</h2>
+<p style="text-align:center">Pedidos pelo WhatsApp — <strong>vamos adicionar o número depois ✔️</strong></p>
+  
+<!-- EXTRA BOLOS -->
+<h2 class="section-title">Mais Sabores</h2>
+<div class="grid">
+  <div class="card">
+    <img src="https://placehold.co/600x400?text=Bolo+Napolitano" alt="Bolo Napolitano" />
+    <h3>Bolo Napolitano</h3>
+    <p class="price">R$ 42,00</p>
+    <p>Três camadas: chocolate, baunilha e morango.</p>
+  </div>
+
+  <div class="card">
+    <img src="https://placehold.co/600x400?text=Bolo+Red+Velvet" alt="Bolo Red Velvet" />
+    <h3>Red Velvet</h3>
+    <p class="price">R$ 55,00</p>
+    <p>Clássico americano com creme suave.</p>
+  </div>
+
+  <div class="card">
+    <img src="https://placehold.co/600x400?text=Bolo+Prestigio" alt="Bolo Prestígio" />
+    <h3>Prestígio</h3>
+    <p class="price">R$ 48,00</p>
+    <p>Chocolate com recheio cremoso de coco.</p>
+  </div>
+</div>
+
+  </div>  <footer>
+    © 2026 — Bolos da Khadija
+  </footer>
 </body>
 </html>
